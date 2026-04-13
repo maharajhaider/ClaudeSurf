@@ -1,6 +1,6 @@
 # ClaudeSurf
 
-A Safari extension that opens Claude AI as a sidebar window alongside your browser.
+A Safari extension that opens Claude AI as a sidebar window alongside your browser when you are not in fullscreen
 
 ## What it does
 
