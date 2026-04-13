@@ -4,18 +4,26 @@ import SafariServices
 @main
 class AppDelegate: NSObject, NSApplicationDelegate {
 
+    var window: NSWindow!
+
     func applicationDidFinishLaunching(_ aNotification: Notification) {
+        let vc = ViewController()
+        window = NSWindow(
+            contentRect: NSRect(x: 0, y: 0, width: 480, height: 200),
+            styleMask: [.titled, .closable, .miniaturizable],
+            backing: .buffered,
+            defer: false
+        )
+        window.title = "OpenClaude"
+        window.contentViewController = vc
+        window.center()
+        window.makeKeyAndOrderFront(nil)
+
         SFSafariExtensionManager.getStateOfSafariExtension(
             withIdentifier: "com.maharajhaider.openclaude.extension"
-        ) { state, error in
+        ) { state, _ in
             DispatchQueue.main.async {
-                if let error = error {
-                    print("Error getting extension state: \(error)")
-                    return
-                }
-                if let state = state {
-                    NSApp.windows.first?.contentViewController?.representedObject = state
-                }
+                vc.updateStatus(enabled: state?.isEnabled ?? false)
             }
         }
     }
