@@ -1,0 +1,387 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		2832C76799E14BDAAC40B580 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE95BF35584B4C3384E93FF0 /* AppDelegate.swift */; };
+		D5BD6F63630F4867BBFDB58A /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 584EB5B574ED4C67AAB783D8 /* ViewController.swift */; };
+		476344B3C57F46019358C480 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 4C57F1B7642646418D13541F /* Main.storyboard */; };
+		A2A09B54498048A39C0DDD1B /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = E332DF3B677646BEBAC6F2BA /* Assets.xcassets */; };
+		B0D8C120B88A4E6FB1C6C2D9 /* SafariWebExtensionHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3596D6148804E7CB5E25929 /* SafariWebExtensionHandler.swift */; };
+		C2528D538B98431482891453 /* Resources in Copy Bundle Resources */ = {isa = PBXBuildFile; fileRef = AD1FE9E56E0B43538FB6E3F5 /* Resources */; };
+		F32C46015083439B9722C624 /* SafariServices.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3004556AC9734F7BBD79DB8C /* SafariServices.framework */; };
+		2AAD7ECDB2EC404AB74FE8BA /* Cocoa.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1A710F41CB4C49F3B31D0BC1 /* Cocoa.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		8DA9A3268D5D4CD18D4FFD81 /* OpenClaude.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = OpenClaude.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		8C4DDF87C81C454CA50CB359 /* OpenClaude Extension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "OpenClaude Extension.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
+		EE95BF35584B4C3384E93FF0 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		584EB5B574ED4C67AAB783D8 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		67A2CAB25A2C4871A9BA10E5 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		E332DF3B677646BEBAC6F2BA /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		4C57F1B7642646418D13541F /* Main.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = Main.storyboard; sourceTree = "<group>"; };
+		B3596D6148804E7CB5E25929 /* SafariWebExtensionHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SafariWebExtensionHandler.swift; sourceTree = "<group>"; };
+		30A4DECF9F4B4DDAB43BEFD4 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		AD1FE9E56E0B43538FB6E3F5 /* Resources */ = {isa = PBXFileReference; lastKnownFileType = folder; path = Resources; sourceTree = "<group>"; };
+		3004556AC9734F7BBD79DB8C /* SafariServices.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SafariServices.framework; path = System/Library/Frameworks/SafariServices.framework; sourceTree = SDKROOT; };
+		1A710F41CB4C49F3B31D0BC1 /* Cocoa.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Cocoa.framework; path = System/Library/Frameworks/Cocoa.framework; sourceTree = SDKROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		5FD36214205247F0808BE4E3 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2AAD7ECDB2EC404AB74FE8BA /* Cocoa.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B39C8E7F9ED74643B6E97D37 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F32C46015083439B9722C624 /* SafariServices.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		FFADDCB7457F4D5CB51942B1 = {
+			isa = PBXGroup;
+			children = (
+				A54AEF0C6E974E7587E33B92 /* OpenClaude */,
+				12A1BC63FCF840DCA1F978EB /* OpenClaude Extension */,
+				20FB271462814C0ABF96087D /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		20FB271462814C0ABF96087D /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				8DA9A3268D5D4CD18D4FFD81 /* OpenClaude.app */,
+				8C4DDF87C81C454CA50CB359 /* OpenClaude Extension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A54AEF0C6E974E7587E33B92 /* OpenClaude */ = {
+			isa = PBXGroup;
+			children = (
+				EE95BF35584B4C3384E93FF0 /* AppDelegate.swift */,
+				584EB5B574ED4C67AAB783D8 /* ViewController.swift */,
+				4C57F1B7642646418D13541F /* Main.storyboard */,
+				E332DF3B677646BEBAC6F2BA /* Assets.xcassets */,
+				67A2CAB25A2C4871A9BA10E5 /* Info.plist */,
+			);
+			path = OpenClaude;
+			sourceTree = "<group>";
+		};
+		12A1BC63FCF840DCA1F978EB /* OpenClaude Extension */ = {
+			isa = PBXGroup;
+			children = (
+				B3596D6148804E7CB5E25929 /* SafariWebExtensionHandler.swift */,
+				AD1FE9E56E0B43538FB6E3F5 /* Resources */,
+				30A4DECF9F4B4DDAB43BEFD4 /* Info.plist */,
+			);
+			path = "OpenClaude Extension";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		6A3CC36852884953BC06D299 /* OpenClaude */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CB5505803D2A49A98B41F687 /* Build configuration list for PBXNativeTarget "OpenClaude" */;
+			buildPhases = (
+				0C355565965E4E93928018D7 /* Sources */,
+				5FD36214205247F0808BE4E3 /* Frameworks */,
+				C89DA2E44DA84E48BF64A6D7 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = OpenClaude;
+			productName = OpenClaude;
+			productReference = 8DA9A3268D5D4CD18D4FFD81 /* OpenClaude.app */;
+			productType = "com.apple.product-type.application";
+		};
+		4091C036F90A4FDBBA74B2AB /* OpenClaude Extension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 640D1AD9CE5F44468F11DBA3 /* Build configuration list for PBXNativeTarget "OpenClaude Extension" */;
+			buildPhases = (
+				ACA7E513170C4278AB1D25E1 /* Sources */,
+				B39C8E7F9ED74643B6E97D37 /* Frameworks */,
+				CB291BD2AEC848BBABEF0A3A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "OpenClaude Extension";
+			productName = "OpenClaude Extension";
+			productReference = 8C4DDF87C81C454CA50CB359 /* OpenClaude Extension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		B0E18ADA394340F1859478BB /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					6A3CC36852884953BC06D299 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+					4091C036F90A4FDBBA74B2AB = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = FE74C21620A14B04BB42D29C /* Build configuration list for PBXProject "OpenClaude" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = FFADDCB7457F4D5CB51942B1;
+			productRefGroup = 20FB271462814C0ABF96087D /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				6A3CC36852884953BC06D299 /* OpenClaude */,
+				4091C036F90A4FDBBA74B2AB /* OpenClaude Extension */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		C89DA2E44DA84E48BF64A6D7 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				476344B3C57F46019358C480 /* Main.storyboard in Resources */,
+				A2A09B54498048A39C0DDD1B /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CB291BD2AEC848BBABEF0A3A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C2528D538B98431482891453 /* Resources in Copy Bundle Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		0C355565965E4E93928018D7 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2832C76799E14BDAAC40B580 /* AppDelegate.swift in Sources */,
+				D5BD6F63630F4867BBFDB58A /* ViewController.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		ACA7E513170C4278AB1D25E1 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B0D8C120B88A4E6FB1C6C2D9 /* SafariWebExtensionHandler.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		08DF57D8230D44798B03F0CB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_EXCEPTION = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		D56A6A1413614F57AE0C1131 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+			};
+			name = Release;
+		};
+		8C0D672E93504855B2411B7A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSTKATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = OpenClaude/Info.plist;
+				LE_SWIFT_PACKAGE_MANAGER_INTEGRATION = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.maharajhaider.openclaude;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		A6F36CC037A243CB92E58E8D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSTKATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = OpenClaude/Info.plist;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.maharajhaider.openclaude;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		7D68A1CB54974D7BBDD0F280 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				INFOPLIST_FILE = "OpenClaude Extension/Info.plist";
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.maharajhaider.openclaude.extension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		AFF5A8373F0A48CEAF3C112B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				INFOPLIST_FILE = "OpenClaude Extension/Info.plist";
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.maharajhaider.openclaude.extension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		FE74C21620A14B04BB42D29C /* Build configuration list for PBXProject "OpenClaude" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				08DF57D8230D44798B03F0CB /* Debug */,
+				D56A6A1413614F57AE0C1131 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		CB5505803D2A49A98B41F687 /* Build configuration list for PBXNativeTarget "OpenClaude" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8C0D672E93504855B2411B7A /* Debug */,
+				A6F36CC037A243CB92E58E8D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		640D1AD9CE5F44468F11DBA3 /* Build configuration list for PBXNativeTarget "OpenClaude Extension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7D68A1CB54974D7BBDD0F280 /* Debug */,
+				AFF5A8373F0A48CEAF3C112B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = B0E18ADA394340F1859478BB /* Project object */;
+}
