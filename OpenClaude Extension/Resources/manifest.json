@@ -1,10 +1,13 @@
 {
   "manifest_version": 3,
   "name": "Open Claude",
-  "version": "1.0",
-  "description": "Open Claude AI in a new window",
+  "version": "1.1",
+  "description": "Open Claude AI as a sidebar window",
+  "background": {
+    "service_worker": "background.js"
+  },
   "action": {
-    "default_popup": "popup.html",
+    "default_title": "Toggle Claude Sidebar",
     "default_icon": {
       "16": "images/icon-16.png",
       "32": "images/icon-32.png",
@@ -18,5 +21,5 @@
     "48": "images/icon-48.png",
     "128": "images/icon-128.png"
   },
-  "permissions": ["tabs"]
+  "permissions": ["tabs", "windows"]
 }
