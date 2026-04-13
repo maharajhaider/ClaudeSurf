@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html, body { width: 100%; height: 100%; overflow: hidden; background: #1a1a2e; }
+    iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+      display: block;
+    }
+    #blocked {
+      display: none;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100%;
+      color: #e8e8f0;
+      font-family: -apple-system, sans-serif;
+      text-align: center;
+      padding: 24px;
+      gap: 16px;
+    }
+    #blocked p { color: #8888aa; font-size: 13px; line-height: 1.5; }
+    #blocked a {
+      padding: 10px 20px;
+      background: linear-gradient(135deg, #cc785c, #d97757);
+      color: white;
+      border-radius: 8px;
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 500;
+    }
+  </style>
+</head>
+<body>
+  <iframe id="frame" src="https://claude.ai"></iframe>
+  <div id="blocked">
+    <p>claude.ai blocked iframe embedding.</p>
+    <a href="https://claude.ai" target="_blank">Open in Tab instead</a>
+  </div>
+  <script>
+    const frame = document.getElementById("frame");
+    const blocked = document.getElementById("blocked");
+    frame.addEventListener("error", () => {
+      frame.style.display = "none";
+      blocked.style.display = "flex";
+    });
+  </script>
+</body>
+</html>

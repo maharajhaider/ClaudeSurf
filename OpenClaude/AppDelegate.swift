@@ -4,6 +4,13 @@ import SafariServices
 @main
 class AppDelegate: NSObject, NSApplicationDelegate {
 
+    static func main() {
+        let app = NSApplication.shared
+        let delegate = AppDelegate()
+        app.delegate = delegate
+        app.run()
+    }
+
     var window: NSWindow!
 
     func applicationDidFinishLaunching(_ aNotification: Notification) {
