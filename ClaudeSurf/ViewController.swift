@@ -43,7 +43,7 @@ class ViewController: NSViewController {
 
     @objc private func openSafariPrefs() {
         SFSafariApplication.showPreferencesForExtension(
-            withIdentifier: "com.maharajhaider.openclaude.extension"
+            withIdentifier: "com.maharajhaider.claudesurf.extension"
         ) { error in
             if let error = error {
                 DispatchQueue.main.async { NSApp.presentError(error) }

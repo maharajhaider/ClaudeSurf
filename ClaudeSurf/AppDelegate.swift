@@ -21,13 +21,13 @@ class AppDelegate: NSObject, NSApplicationDelegate {
             backing: .buffered,
             defer: false
         )
-        window.title = "OpenClaude"
+        window.title = "ClaudeSurf"
         window.contentViewController = vc
         window.center()
         window.makeKeyAndOrderFront(nil)
 
         SFSafariExtensionManager.getStateOfSafariExtension(
-            withIdentifier: "com.maharajhaider.openclaude.extension"
+            withIdentifier: "com.maharajhaider.claudesurf.extension"
         ) { state, _ in
             DispatchQueue.main.async {
                 vc.updateStatus(enabled: state?.isEnabled ?? false)
