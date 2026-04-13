@@ -7,6 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		7BA5EFA756D64F24BA966F96 /* OpenClaude Extension.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = 8C4DDF87C81C454CA50CB359 /* OpenClaude Extension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		2832C76799E14BDAAC40B580 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE95BF35584B4C3384E93FF0 /* AppDelegate.swift */; };
 		2AAD7ECDB2EC404AB74FE8BA /* Cocoa.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1A710F41CB4C49F3B31D0BC1 /* Cocoa.framework */; };
 A2A09B54498048A39C0DDD1B /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = E332DF3B677646BEBAC6F2BA /* Assets.xcassets */; };
@@ -29,6 +30,30 @@ A2A09B54498048A39C0DDD1B /* Assets.xcassets in Resources */ = {isa = PBXBuildFil
 		E332DF3B677646BEBAC6F2BA /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		EE95BF35584B4C3384E93FF0 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
+
+/* Begin PBXContainerItemProxy section */
+		72F1028D27E6436E894F9115 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = B0E18ADA394340F1859478BB /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 4091C036F90A4FDBBA74B2AB;
+			remoteInfo = "OpenClaude Extension";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		74E22A124C604A989DA98AA6 /* Embed App Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				7BA5EFA756D64F24BA966F96 /* OpenClaude Extension.appex in Embed App Extensions */,
+			);
+			name = "Embed App Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		5FD36214205247F0808BE4E3 /* Frameworks */ = {
@@ -126,10 +151,12 @@ E332DF3B677646BEBAC6F2BA /* Assets.xcassets */,
 				0C355565965E4E93928018D7 /* Sources */,
 				5FD36214205247F0808BE4E3 /* Frameworks */,
 				C89DA2E44DA84E48BF64A6D7 /* Resources */,
+				74E22A124C604A989DA98AA6 /* Embed App Extensions */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				8B524A53217C4AD7894E21B2 /* PBXTargetDependency */,
 			);
 			name = OpenClaude;
 			productName = OpenClaude;
@@ -191,6 +218,14 @@ A2A09B54498048A39C0DDD1B /* Assets.xcassets in Resources */,
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		8B524A53217C4AD7894E21B2 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 4091C036F90A4FDBBA74B2AB /* OpenClaude Extension */;
+			targetProxy = 72F1028D27E6436E894F9115 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin PBXSourcesBuildPhase section */
 		0C355565965E4E93928018D7 /* Sources */ = {
