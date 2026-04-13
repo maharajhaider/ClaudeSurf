@@ -32,7 +32,7 @@
                 </application>
                 <customObject id="Voe-Tx-rLC" customClass="AppDelegate" customModule="OpenClaude" customModuleProvider="target" sceneMemberID="delegate"/>
                 <customObject id="YLy-65-1bz" customClass="NSFontManager" sceneMemberID="fontManager"/>
-                <customObject id="B8D-0N-5wS" sceneMemberID="firstResponder"/>
+                <customObject id="Rqx-eP-7sF" sceneMemberID="firstResponder"/>
             </objects>
             <point key="canvasLocation" x="75" y="0.0"/>
         </scene>
